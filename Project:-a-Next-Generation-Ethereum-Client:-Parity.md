@@ -67,7 +67,8 @@ Interest in Product Design is desirable.
 
 **Mentors:** Dr. Gavin Wood / Dr. Aeron Buchanan.
 
-For extended information on the project please visit: https://github.com/ethcore 
+For extended information on the project please visit: https://github.com/ethcore
+ 
 For Contributor's Licence Agreement terms please visit: https://ethcore.io/cla.html
 
 
