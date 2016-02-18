@@ -36,7 +36,8 @@ Docker images available
 Library APIs are fully documented
 
 **DEVELOPMENT:**
-**How we make the best software for you**
+
+**How we make the best software**
 To allow you to get our latest improvements as soon as possible, we aim to make our releases at a roughly 6-week cycle. We maintain three different releases at any one time; the stable release which is our most mature and tested software. The beta release has additional features and better performance but may yet have quirks and issues to be fixed. Finally, the nightly release is our cutting-edge software build but comes with a strong caveat against using it for managing anything of value.
 
 **Tested from Day One:**
