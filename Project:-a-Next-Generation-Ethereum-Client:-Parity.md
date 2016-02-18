@@ -61,7 +61,7 @@ Interest in Product Design is desirable.
 
 2. Experience with both front end and back end web development is desirable. 
 
-3. This project encompasses so much different tools the student is not expected to know everything before he starts coding, but will certainly know a lot once the Program ends. A desire to learn about new technologies on a challenging project is highly recommended.
+3. This project encompasses so much different tools the student is not expected to know everything before he starts coding, but will certainly know a lot once the Program ends. A desire to learn about new technologies is highly desirable.
 
 **Skill Level:** Medium to High. 
 
