@@ -2,10 +2,12 @@
 
 Before co-founding Ethcore, Gavin was the CTO and co-founder of the Ethereum Project. He is the co-designer of the Ethereum Protocol, the lead programmer on the C++ Ethereum software client, and was the project chief of the IDE, Solidity programming language, and the Swarm and Whisper protocols. He has pushed the state-of-the-art in video analysis tools and programming languages, as well as co-founding several technology start-ups. Gavin has given seminars and presented to numerous audiences around the world from keynotes at regional technology conferences to musings on the future of legal systems. He coined the terms 'web three' and 'alegality'.
 
+
 **Technical management**
 
 **Dr. Aeron Buchanan.** 
 Dr. Buchanan received his doctorate from the Robotics department of Oxford University in the field of Computer Vision, after working as an algorithm designer for the special effects industry and reading Engineering and Computer Science for his undergraduate degree. He has since designed algorithms for UAVs, started tech companies building light-show controllers and blockchain technology, plus acted as a consultant to economics professors and ecological research laboratories. He is currently the CTO of his latest new venture: EthCore, a company aiming to continue the advancements in consensus platform technology and more readily bring the benefits to society and the economy.
+
 
 **Scrum Master and lead developers**
 
@@ -15,6 +17,7 @@ Before joining Ethcore, Marek worked on application programming interface for Et
 **Arkadiy Parnonyan**
 With twelve years of experience and proficiency in C/C++, STL, boost, Qt and cross-platform development, among others, Arkadiy joined Ethereum DEV as a Core Developer working on the C++ Ethereum client core. Before this, he led the development team at Comindware and Acronis, where he managed the Acronis True Image Home Product development. He also worked as a senior software developer for Mobileyes and holds a Computer Science degree from Taganrog State University.	
 
+
 **Senior Developers**
 
 **Chris Hitchcott.**
@@ -22,6 +25,7 @@ From a young age Chris has always had a passion for Web Development and Digital 
 
 **Tomasz Drwięga.**
 Devoted programmer passionate about functional yet practical code, Tomasz specializes in Java, Type and Script. Web development consultant and trainer, his fascination with cutting edge Blockchain technology made him join Ethcore as a senior developer. 
+
 
 **Project Management & Operations**
 
@@ -33,6 +37,7 @@ Before starting Ethcore Ltd., Jutta oversaw the IT security audit for the Ethere
 
 **Raul Romanutti.**
 Raul discovered blockchain technology by following on the implications of its innovative elements and how these could change socio-economic dynamics. He joined Ethcore after working closely with the Ethereum team assisting in operations. Before this, his professional experience centred in project management and communications for the nonprofit sector both in South America and Africa. He also worked as a Project Assistant at BZFO and the Jiyan Foundation for Human Rights in Germany, focusing on refugee protection advocacy in Europe and the Middle East.
+
 
 **Finance & Legal**
 
