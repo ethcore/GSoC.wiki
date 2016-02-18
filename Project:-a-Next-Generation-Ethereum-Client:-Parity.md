@@ -56,6 +56,6 @@ Every single line in our codebase is fully reviewed by at least one expert devel
 
 **Skill Level:** High. 
 
-**Mentor:** Dr. Gavin Wood / Dr. Aeron Buchanan.
+**Mentors:** Dr. Gavin Wood / Dr. Aeron Buchanan.
 
 
