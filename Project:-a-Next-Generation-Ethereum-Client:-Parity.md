@@ -60,4 +60,6 @@ Every single line in our codebase is fully reviewed by at least one expert devel
 
 **Mentors:** Dr. Gavin Wood / Dr. Aeron Buchanan.
 
+For extended information on the project please visit: https://github.com/ethcore 
+
 
