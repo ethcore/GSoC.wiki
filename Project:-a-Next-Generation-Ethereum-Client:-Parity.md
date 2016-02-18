@@ -55,6 +55,7 @@ Every single line in our codebase is fully reviewed by at least one expert devel
 **Expected results of the project:** launch of Parity 1.0,  Civility 1.1  and Tenuity 1.2
 
 **Knowledge prerequisite:** 
+
 1. Good all-round engineers with good understanding of Javascript, the more you know about it the better. 
 Interest in Product Design is desirable.
 
