@@ -1,5 +1,6 @@
 **PARITY 0.9 : PRE-RELEASE**
 **Next Generation Ethereum Client**
+
 We're creating the world's fastest and lightest Ethereum client. Written in the sophisticated, cutting-edge Rust language, we can push the limits of reliability, performance and code clarity all at once. We're happy to release our source code under the GPLv3 licence; we hope you'll have as much fun reading and using our code as we had designing and writing it. You can use it for any of your Ethereum needs.
 
 **Parity's features:**
