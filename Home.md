@@ -1,9 +1,13 @@
 **Welcome to Ethcore's Ideas List  - Google Summer of Code 2016**
 
-You will find all the information you need on GSoC Wiki tab under "Pages".
+You will find all the information you need on GSoC Wiki tab under **"Pages"**.
+
+--
 
 **ANNOUNCING PARITY**
+
 **08 FEBRUARY 2016**
+
 **Update from Ethcore Founder, Dr Gavin Wood**
 
 Here at Ethcore we believe that the blockchain is here to stay. We believe that IoT is here to stay. We believe that decentralization and empowerment are here to stay. The digitization of assets, contracts and identity will help individuals, businesses and governments do what they need to do faster, better and cheaper. That's why we're building the best technology for running the best blockchains in the world.
