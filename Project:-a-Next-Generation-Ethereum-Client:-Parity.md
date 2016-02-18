@@ -52,7 +52,7 @@ Every single line in our codebase is fully reviewed by at least one expert devel
 
 (more information regarding instalation and usage of the client can be found on: https://github.com/ethcore/parity/wiki)
 
-**Expected results:** launch of Parity 1.0,  Civility 1.1  and Tenuity 1.2
+**Expected results of the project:** launch of Parity 1.0,  Civility 1.1  and Tenuity 1.2
 
 **Knowledge prerequisite:** good all-round engineers with good understanding of Javascript, the more you know about Javascript the better. This project encompasses so much different tools the student is not expected to know everything before he starts coding, but will certainly know a lot once the Program ends. A desire to learn about new technologies on a challenging project is highly recommended.
 
