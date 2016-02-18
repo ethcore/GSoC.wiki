@@ -48,5 +48,12 @@ We pride ourselves on passing all 1,000+ consensus tests in the client consensus
 **100% Reviewed:**
 Every single line in our codebase is fully reviewed by at least one expert developer (and routinely two or more) before being placed in the main repository. We strive for excellence; static code checking is used on every compile to cut out bad idioms. Style is enforced before any alteration may be made to the main repository. Continuous integration guarantees our codebase always compiles and tests always pass.
 
-(more information regarding instalation and usage of the client can be found on: https://github.com/ethcore/parity/wiki) 
+(more information regarding instalation and usage of the client can be found on: https://github.com/ethcore/parity/wiki)
+
+**Expected results:** launch of Parity 1.0,  Civility 1.1  and Tenuity 1.2
+
+**Knowledge prerequisite:** good all-round engineers with good understanding of Javascript, the more you know about Javascript the better. This project encompasses so much different tools the student is not expected to know everything before he starts coding, but will certainly know a lot once the Program ends. A desire to learn about new technologies on a challenging project is highly recommended.
+
+**Skill Level:** High. 
+
 
