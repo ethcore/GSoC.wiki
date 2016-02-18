@@ -28,6 +28,9 @@ Before joining Ethcore, Nikolay was the Senior Software Architect behind the Com
 
 **Senior Developers**
 
+**Konstantin Kudryavtsev.**
+Konstantin is a generalist software engineer and evangelist. Prior to joining Ethereum he has worked on a number of projects, ranging from web service APIs to high- performance computational neuroscience simulations. He joined Ethereum initially as a Senior Technical Analyst, working as part of the Communications Team in London. His day to day activities involved community education through giving talks and social media interactions, third-party integrations and web infrastructure development and support. He later assumed the role Head of Technical Relations to focus on wider community outreach and developer support.
+
 **Chris Hitchcott.**
 From a young age Chris has always had a passion for Web Development and Digital Media; since his early teens he's been designing and building websites and apps. He studied Graphics Design at the University of Leeds. He was an early adopter of Bitcoin and decided to deep dive into Ethereum after discovering a web-centric approach to Dapp development.
 
