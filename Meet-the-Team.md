@@ -14,9 +14,17 @@ Dr. Buchanan received his doctorate from the Robotics department of Oxford Unive
 **Marek Kotewicz.** 
 Before joining Ethcore, Marek worked on application programming interface for Ethereum: he co-designed and implemented it. Then oversaw partners integration with Ethereum. Besides that he was also responsible for cross-platform build system for Ethereum C++ client. Marek is excited about developing groundbreaking technologies. He started following and contributing to Ethereum project at early 2014. 
 
-**Arkadiy Parnonyan**
+**Arkadiy Parnonyan.**
 With twelve years of experience and proficiency in C/C++, STL, boost, Qt and cross-platform development, among others, Arkadiy joined Ethereum DEV as a Core Developer working on the C++ Ethereum client core. Before this, he led the development team at Comindware and Acronis, where he managed the Acronis True Image Home Product development. He also worked as a senior software developer for Mobileyes and holds a Computer Science degree from Taganrog State University.	
 
+**Core Developeers**
+
+**Tomasz Drwięga.**
+Tomasz is a devoted programmer and computer scientist who is passionate about functional yet practical code. Tomasz specializes in {Java, Type} × {Script, _}. An aspiring Enterpreneur, web development consultant and trainer, his fascination with Blockchain technology and Rust programming language led to him join Ethcore as a Senior Developer in late 2015.
+
+
+**Nikolay Volf.**
+Before joining Ethcore, Nikolay was the Senior Software Architect behind the Comindware Process, the renowned business critical sales process automation software. Nikolay was also the Solution Architect of many successful projects based on MS SharePoint fulfilled for Russian top enterprises, including Alliance Healthcare and TOPS Consulting.
 
 **Senior Developers**
 
