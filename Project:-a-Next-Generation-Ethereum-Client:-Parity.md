@@ -69,6 +69,6 @@ Interest in Product Design is desirable.
 
 For extended information on the project please visit: https://github.com/ethcore
  
-For Contributor's Licence Agreement terms please visit: https://ethcore.io/cla.html
+In order to accept your pull request, we need you to submit a CLA. You only need to do this once. If you are submitting a pull request for the first time, just let us know that you have completed the CLA and we can cross-check with your GitHub username. For Contributor's Licence Agreement terms please visit: https://ethcore.io/cla.html
 
 
