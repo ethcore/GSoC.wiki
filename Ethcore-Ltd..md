@@ -1,9 +1,9 @@
 **Ethcore Ltd.**
 
 
-Ethcore is dedicated to helping you get the most out of open source blockchain technology. We come from a wide variety of backgrounds; computer science, engineering, consulting, finance and law. We've lived through the expansive growth in capabilities that blockchain has seen over the last few years. We are the people that brought the world the most advanced blockchain technology to date. We are the thinkers, makers and coders that can help you realise your blockchain potential.
+Ethcore is dedicated to helping get the most out of open source blockchain technology. We come from a wide variety of backgrounds; computer science, engineering, consulting, finance and law. We've lived through the expansive growth in capabilities that blockchain has seen over the last few years. We are the people that brought the world the most advanced blockchain technology to date. We are the thinkers, makers and coders that can help you realise your blockchain potential.
 
-With our technology and expertise, we'll enable you to build the solutions you need to ride the wave of decentralisation and empowerment, building maximally reliable, flexible and scalable systems to deliver not only your immediate needs but provide the unprecedented levels of innovation fertility that only blockchain can supply.
+With our technology and expertise, we'll enable organizations to build the solutions they need to ride the wave of decentralisation and empowerment, building maximally reliable, flexible and scalable systems to deliver not only their immediate needs but provide the unprecedented levels of innovation fertility that only blockchain can supply.
 
 Code with the Best
 We are seeking out the world's best developers to build the future of blockchain and Web 3.0. Coding in Ethcore is not for the faint of heart, but if you think you've got what it takes, check the issue tracker send us a pull request or two.
